@@ -4,16 +4,16 @@
 
 :Q: What is the current progress status?
 :A: The ported code is at least from JTS 1.11. 
-    =============== ================
-    algorithm.*     Partially ported
-    geom.*          Partially ported, member functions require full operation.* port
-    geomgraph.*     Partially ported
-    io.*            Complete (for WKT reading/writing)
-    operation.*     Partially ported (IsSimpleOp)
-    index.*         Partially ported (kdtree and quadtree)
-    planargraph.*   Partially ported
-    trangulate.*    Partially ported
-    =============== ================
+=============== ================
+algorithm.*     Partially ported
+geom.*          Partially ported, member functions require full operation.* port
+geomgraph.*     Partially ported
+io.*            Complete (for WKT reading/writing)
+operation.*     Partially ported (IsSimpleOp)
+index.*         Partially ported (kdtree and quadtree)
+planargraph.*   Partially ported
+trangulate.*    Partially ported
+=============== ================
 
 :Q: Is there any planned release date?
 :A: Not yet.
