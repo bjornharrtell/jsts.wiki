@@ -1,3 +1,17 @@
 :Q: How are overloaded constructors/functions/methods ported from JTS to JSTS?
-:A: As the goal is to keep the same API as JTS overloaded constructors and functions must be taken care of. I usually do it by testing arguments. An example is the constructor of jsts.geomgraph.TopologyLocation.
+:A: As the goal is to keep the same API as JTS overloaded constructors and functions must be taken care of by
+    testing the arguments. An example is the constructor of jsts.geomgraph.TopologyLocation.
 
+:Q: What is the current progress status?
+:A: The ported code is at least from JTS 1.11. 
+    |algorithm.*   | Partially ported
+    |geom.*        | Partially ported, member functions require full operation.* port
+    |geomgraph.*   | Partially ported
+    |io.*          | Complete (for WKT reading/writing)
+    |operation.*   | Partially ported (IsSimpleOp)
+    |index.*       | Partially ported (kdtree and quadtree)
+    |planargraph.* | Partially ported
+    |trangulate.*  | Partially ported
+
+:Q: Is there any planned release date?
+:A: Not yet.
