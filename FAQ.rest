@@ -1,6 +1,5 @@
-:Q: How are overloaded constructors/functions/methods ported from JTS to JSTS?
-:A: As the goal is to keep the same API as JTS overloaded constructors and functions must be taken care of by
-    testing the arguments. An example is the constructor of jsts.geomgraph.TopologyLocation.
+Generic
+=======
 
 :Q: What is the current progress status?
 :A: The ported code is at least from JTS 1.11. See the table below for status per namespace.
@@ -30,3 +29,13 @@ util.*                        Not started
 
 :Q: Is there any planned release date?
 :A: Not yet.
+
+Development
+===========
+
+:Q: How are overloaded constructors/functions/methods to be handled ported?
+:A: As the goal is to keep the same API as JTS overloaded constructors and functions must be taken care of by testing the arguments. An example is the constructor of jsts.geomgraph.TopologyLocation.
+
+:Q: How are collection classes to be handled?
+:A: Generic lists or sets can at most times be replaced by standard JavaScript arrays. jsts.Hashtable can be used in place of Map type collections. TreeMaps (sorted maps) are yet to be decided.
+
