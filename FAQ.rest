@@ -4,29 +4,29 @@
 
 :Q: What is the current progress status?
 :A: The ported code is at least from JTS 1.11. See the table below for status per namespace.
-=============================== =================================================================
-algorithm.*                     Partially ported
-geom.*                          Partially ported, member functions require full operation.* port
-geomgraph.*                     Partially ported
-io.*                            Complete (for WKT reading/writing)
-operation.*                     Partially ported (IsSimpleOp)
-operation.buffer.*              Partially ported
-operation.distance.*            Partially ported
-operation.linemerge.*           Not started
-operation.overlay.*             Not started
-operation.polygonize.*          Not started
-operation.predicate.*           Not started
-operation.relate.*              Not started
-operation.union.*               Not started
-operation.valid.*               Not started
-index.*                         Partially ported (kdtree and quadtree)
-planargraph.*                   Partially ported
-precision.*                     Not started
-shape.*                         Not started
-simple.*                        Not started
-trangulate.*                    Partially ported
-util.*                          Not started
-=============================== =================================================================
+============================= =================================================================
+algorithm.*                   Partially ported
+geom.*                        Partially ported, member functions require full operation.* port
+geomgraph.*                   Partially ported
+io.*                          Complete (for WKT reading/writing)
+operation.*                   Partially ported (IsSimpleOp)
+operation.buffer.*            Partially ported
+operation.distance.*          Partially ported
+operation.linemerge.*         Not started
+operation.overlay.*           Not started
+operation.polygonize.*        Not started
+operation.predicate.*         Not started
+operation.relate.*            Not started
+operation.union.*             Not started
+operation.valid.*             Not started
+index.*                       Partially ported (kdtree and quadtree)
+planargraph.*                 Partially ported
+precision.*                   Not started
+shape.*                       Not started
+simple.*                      Not started
+trangulate.*                  Partially ported
+util.*                        Not started
+============================= =================================================================
 
 :Q: Is there any planned release date?
 :A: Not yet.
