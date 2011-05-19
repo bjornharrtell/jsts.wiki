@@ -33,9 +33,12 @@ util.*                        Not started
 Development
 ===========
 
-:Q: How are overloaded constructors/functions/methods to be handled ported?
+:Q: Can you outline the process of porting a Java class?
+:A: The best example is to look at some of the already ported code but the general process is to cut and paste the complete Java-code, create the constructor as a fully qualified JavaScript function, prepend each method with the fully qualified prototype of the constructor, move argument types into jsdocs comments and prepend member variables with "this". Note that additional work is almost always required because of Java/JavaScript differences.
+
+:Q: How should overloaded constructors/functions/methods be ported?
 :A: As the goal is to keep the same API as JTS overloaded constructors and functions must be taken care of by testing the arguments. An example is the constructor of jsts.geomgraph.TopologyLocation.
 
-:Q: How are collection classes to be handled?
+:Q: How should collection classes be ported?
 :A: Generic lists or sets can at most times be replaced by standard JavaScript arrays. jsts.Hashtable can be used in place of Map type collections. TreeMaps (sorted maps) are yet to be decided.
 
