@@ -8,13 +8,13 @@ Generic
 :Q: What is the current progress status?
 :A: The ported code is at least from JTS 1.11. See the table below for status per namespace.
 ============================= =================================================================
-algorithm.*                   Partially ported
-geom.*                        Partially ported (require full operation.* port)
-geomgraph.*                   Partially ported
-io.*                          Complete (for WKT reading/writing)
+algorithm.*                   Started
+geom.*                        Started (require full operation.* port)
+geomgraph.*                   Started
+io.*                          Complete (WKT reading/writing)
 operation.*                   Partially ported (IsSimpleOp)
-operation.buffer.*            Partially ported
-operation.distance.*          Partially ported
+operation.buffer.*            Started
+operation.distance.*          Complete
 operation.linemerge.*         Not started
 operation.overlay.*           Not started
 operation.polygonize.*        Not started
@@ -22,12 +22,12 @@ operation.predicate.*         Not started
 operation.relate.*            Not started
 operation.union.*             Not started
 operation.valid.*             Not started
-index.*                       Partially ported (kdtree and quadtree)
-planargraph.*                 Partially ported
+index.*                       Started (kdtree and quadtree)
+planargraph.*                 Started
 precision.*                   Not started
 shape.*                       Not started
 simple.*                      Not started
-trangulate.*                  Partially ported
+trangulate.*                  Started
 util.*                        Not started
 ============================= =================================================================
 
