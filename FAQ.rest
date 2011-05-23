@@ -8,27 +8,27 @@ Generic
 :Q: What is the current progress status?
 :A: The ported code is at least from JTS 1.11. See the table below for status per namespace.
 ============================= =================================================================
-algorithm.*                   Started
-geom.*                        Started (require full operation.* port)
-geomgraph.*                   Started
-io.*                          Complete (WKT reading/writing)
-operation.*                   Partially ported (IsSimpleOp)
-operation.buffer.*            Started
-operation.distance.*          Complete
-operation.linemerge.*         Not started
-operation.overlay.*           Not started
-operation.polygonize.*        Not started
-operation.predicate.*         Not started
-operation.relate.*            Not started
-operation.union.*             Not started
-operation.valid.*             Not started
-index.*                       Started (kdtree and quadtree)
-planargraph.*                 Started
-precision.*                   Not started
-shape.*                       Not started
-simple.*                      Not started
-trangulate.*                  Started
-util.*                        Not started
+algorithm.*                   50%
+geom.*                        75% (require full operation.* port)
+geomgraph.*                   50%
+io.*                          100% (WKT reading/writing)
+operation.*                   50% (IsSimpleOp)
+operation.buffer.*            10%
+operation.distance.*          100%
+operation.linemerge.*         0%
+operation.overlay.*           0%
+operation.polygonize.*        0%
+operation.predicate.*         0%
+operation.relate.*            10%
+operation.union.*             0%
+operation.valid.*             0%
+index.*                       75% (kdtree and quadtree)
+planargraph.*                 50%
+precision.*                   0%
+shape.*                       0%
+simple.*                      0%
+trangulate.*                  50%
+util.*                        0%
 ============================= =================================================================
 
 :Q: Is there any planned release date?
