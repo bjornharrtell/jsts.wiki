@@ -19,7 +19,7 @@ operation.linemerge.*         0%
 operation.overlay.*           0%
 operation.polygonize.*        0%
 operation.predicate.*         0%
-operation.relate.*            10%
+operation.relate.*            30%
 operation.union.*             0%
 operation.valid.*             0%
 index.*                       75% (kdtree and quadtree)
