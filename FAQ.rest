@@ -44,5 +44,5 @@ Development
 :A: As the goal is to keep the same API as JTS overloaded constructors and functions must be taken care of by testing the arguments. An example is the constructor of jsts.geomgraph.TopologyLocation.
 
 :Q: How should collection classes be ported?
-:A: Generic lists or sets can at most times be replaced by standard JavaScript arrays. jsts.Hashtable can be used in place of Map type collections. TreeMaps (sorted maps) are yet to be decided.
+:A: Generic lists or sets can at most times be replaced by standard JavaScript arrays. jsts.Hashtable can be used in place of Map type collections. Iterator loops should be replaces by standard for loops on arrays. TreeMaps (sorted maps) are yet to be decided.
 
