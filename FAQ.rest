@@ -19,7 +19,7 @@ operation.linemerge.*         0%
 operation.overlay.*           0%
 operation.polygonize.*        0%
 operation.predicate.*         0%
-operation.relate.*            30%
+operation.relate.*            50%
 operation.union.*             0%
 operation.valid.*             0%
 index.*                       75% (kdtree and quadtree)
@@ -41,8 +41,7 @@ Development
 :A: The best example is to look at some of the already ported code but the general process is to cut and paste the complete Java-code, create the constructor as a fully qualified JavaScript function, prepend each method with the fully qualified prototype of the constructor, move argument types into jsdocs comments and prepend member variables with "this". Note that additional work is almost always required because of Java/JavaScript differences.
 
 :Q: How should overloaded constructors/functions/methods be ported?
-:A: As the goal is to keep the same API as JTS overloaded constructors and functions must be taken care of by testing the arguments. An example is the constructor of jsts.geomgraph.TopologyLocation.
+:A: As the goal is to keep the same API as JTS. Overloaded constructors and functions must be taken care of by testing the arguments. An example is the constructor of jsts.geomgraph.TopologyLocation.
 
 :Q: How should collection classes be ported?
-:A: Generic lists or sets can at most times be replaced by standard JavaScript arrays. jsts.Hashtable can be used in place of Map type collections. Iterator loops should be replaces by standard for loops on arrays. TreeMaps (sorted maps) are yet to be decided.
-
+:A: Lists or Sets can at most times be replaced by standard JavaScript arrays. HashMap can be replaces by standard JavaScript objects. TreeMap can handles as with HashMap with sorting on element access. Iterator loops should be replaces by standard for loops on arrays.
