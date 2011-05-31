@@ -10,7 +10,7 @@ Generic
 ============================= =================================================================
 algorithm.*                   50%
 geom.*                        75% (require full operation.* port)
-geomgraph.*                   50%
+geomgraph.*                   65%
 io.*                          100% (WKT reading/writing)
 operation.*                   50% (IsSimpleOp)
 operation.buffer.*            10%
