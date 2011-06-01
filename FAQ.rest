@@ -34,6 +34,10 @@ util.*                        0%
 :Q: Is there any planned release date?
 :A: Not yet.
 
+
+:Q: What is the browser requirements?
+:A: Unknown at this time. The JavaScript ES5 Array methods every, forEach, map and reduce are required. If these are missing in the target browser they can be implemented as extensions using JavaScript ES4 but this compatibility layer is not currently included.
+
 :Q: Why aren't multigeom types instanceof jsts.geom.GeometryCollection?
 :A: They are, but instanceof cannot be used because of multiple inheritance with OpenLayers classes.
 
