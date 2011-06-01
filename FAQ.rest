@@ -34,6 +34,12 @@ util.*                        0%
 :Q: Is there any planned release date?
 :A: Not yet.
 
+:Q: Why aren't multigeom types instanceof jsts.geom.GeometryCollection?
+:A: They are, but instanceof cannot be used because of multiple inheritance with OpenLayers classes.
+
+:Q: Why can't I use jsts.geom.Point in OpenLayers?
+:A: There is no corresponding OpenLayers Geometry class. OpenLayers.Geometry.Point corresponds to jsts.geom.Coordinate. jsts.geom.Point has in internal coordinate which should be accessed with getCoordinate. Merging Coordinate and Point was considered but ruled out as causing more problems than it would solve.
+
 Development
 ===========
 
