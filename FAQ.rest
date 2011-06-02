@@ -38,9 +38,6 @@ util.*                        0%
 :Q: What is the browser requirements?
 :A: Unknown at this time. The JavaScript ES5 Array methods every, forEach, map and reduce are required. If these are missing in the target browser they can be implemented as extensions using JavaScript ES3 but this compatibility layer is not currently included.
 
-:Q: Why aren't multigeom types instanceof jsts.geom.GeometryCollection?
-:A: They are, but instanceof cannot be used because of multiple inheritance with OpenLayers classes.
-
 :Q: Why can't I use jsts.geom.Point in OpenLayers?
 :A: There is no corresponding OpenLayers Geometry class. OpenLayers.Geometry.Point corresponds to jsts.geom.Coordinate. jsts.geom.Point has in internal coordinate which should be accessed with getCoordinate. Merging Coordinate and Point was considered but ruled out as causing more problems than it would solve.
 
@@ -50,8 +47,31 @@ Development
 :Q: Can you outline the process of porting a Java class?
 :A: The best example is to look at some of the already ported code but the general process is to cut and paste the complete Java-code, create the constructor as a fully qualified JavaScript function, prepend each method with the fully qualified prototype of the constructor, move argument types into jsdocs comments and prepend member variables with "this". Note that additional work is almost always required because of Java/JavaScript differences.
 
+:Q: What conventions should be followed for JSDocs comments?
+:A: Use whatever http://code.google.com/p/jsdoc-toolkit/ allows/requires, since it's used to generate the API docs.
+
 :Q: How should overloaded constructors/functions/methods be ported?
 :A: As the goal is to keep the same API as JTS. Overloaded constructors and functions must be taken care of by testing the arguments. An example is the constructor of jsts.geomgraph.TopologyLocation.
 
 :Q: How should collection classes be ported?
 :A: Lists or Sets can at most times be replaced by standard JavaScript arrays. HashMap can be replaces by standard JavaScript objects. TreeMap can handles as with HashMap with sorting on element access. Iterator loops should be replaces by standard for loops on arrays.
+
+:Q: Why aren't multigeom types instanceof jsts.geom.GeometryCollection?
+:A: They are, but instanceof cannot be used because of multiple inheritance with OpenLayers classes.
+
+:Q: How should inheritance and multiple inheritance be implemented?
+:A: Example code:
+
+::
+
+ Parent = function();
+ Child = function();
+ Child.prototype = new Parent();
+ Child.constructor = Child
+
+The above is used to follow Google style guide and allow Eclipse to pick up the prototype in it's outline and intellisense.
+
+In depth:
+http://www.coolpage.com/developer/javascript/Correct%20OOP%20for%20Javascript.html
+
+As of yet we cannot recommend a solution to support multiple inheritance.
