@@ -6,8 +6,8 @@ Generic
 =======
 
 :Q: What is the current progress status?
-:A: The ported code is at least from JTS 1.11. See the table below for status per namespace.
-============================= =================================================================
+:A: The ported code is based on JTS trunk (1.11+). See the table below for status per namespace.
+============================= ==================================================================
 algorithm.*                   50%
 geom.*                        75% (require full operation.* port)
 geomgraph.*                   65%
@@ -16,11 +16,11 @@ operation.*                   50% (IsSimpleOp)
 operation.buffer.*            10%
 operation.distance.*          100%
 operation.linemerge.*         0%
-operation.overlay.*           0%
+operation.overlay.*           5%
 operation.polygonize.*        0%
 operation.predicate.*         0%
-operation.relate.*            90%
-operation.union.*             0%
+operation.relate.*            100%
+operation.union.*             10%
 operation.valid.*             0%
 index.*                       75% (kdtree and quadtree)
 planargraph.*                 50%
@@ -29,14 +29,16 @@ shape.*                       0%
 simple.*                      0%
 triangulate.*                 50%
 util.*                        0%
-============================= =================================================================
+============================= ==================================================================
 
 :Q: Is there any planned release date?
 :A: Not yet.
 
-
 :Q: What is the browser requirements?
 :A: Unknown at this time. The JavaScript ES5 Array methods every, forEach, map and reduce are required. If these are missing in the target browser they can be implemented as extensions using JavaScript ES3 but this compatibility layer is not currently included.
+
+:Q: Which version of OpenLayers is supported?
+:A: Target version is OpenLayers 2.11
 
 :Q: Why can't I use jsts.geom.Point in OpenLayers?
 :A: There is no corresponding OpenLayers Geometry class. OpenLayers.Geometry.Point corresponds to jsts.geom.Coordinate. jsts.geom.Point has in internal coordinate which should be accessed with getCoordinate. Merging Coordinate and Point was considered but ruled out as causing more problems than it would solve.
@@ -74,4 +76,4 @@ The above is used to follow Google style guide and allow Eclipse to pick up the 
 In depth:
 http://www.coolpage.com/developer/javascript/Correct%20OOP%20for%20Javascript.html
 
-As of yet we cannot recommend a solution to support multiple inheritance.
+As of yet we cannot recommend a general solution to support multiple inheritance.
