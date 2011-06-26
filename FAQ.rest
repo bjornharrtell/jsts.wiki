@@ -12,7 +12,7 @@ algorithm.*                   50%
 geom.*                        75% (require full operation.* port)
 geomgraph.*                   65%
 io.*                          90% (WKT reading/writing)
-operation.*                   50% (IsSimpleOp)
+operation.*                   80%
 operation.buffer.*            10%
 operation.distance.*          100%
 operation.linemerge.*         0%
