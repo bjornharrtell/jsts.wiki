@@ -22,7 +22,7 @@ operation.predicate.*         0%
 operation.relate.*            100%
 operation.union.*             10%
 operation.valid.*             0%
-index.*                       75% (kdtree and quadtree)
+index.*                       75% (kdtree, quadtree and strtree)
 planargraph.*                 50%
 precision.*                   0%
 shape.*                       0%
