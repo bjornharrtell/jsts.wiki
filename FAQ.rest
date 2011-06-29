@@ -53,9 +53,7 @@ Development
 :A: Use whatever http://code.google.com/p/jsdoc-toolkit/ allows/requires, since it's used to generate the API docs.
 
 :Q: How should test cases be handled?
-:A: JSTS uses the Jasmine (http://pivotal.github.com/jasmine) framework for JavaScript BDD. Existing testcases live in /test/spec/jsts and the testrunner is a singe html page called SpecRunner.html. Some testcases are describing and testing an isolated class, others are testing functionality combined by multiple classes.
-
-Note that a few tests uses AJAX to fetch test data in xml that originates from the original JTS project which means that the testrunner must be run on a webserver to allow the browser to make the AJAX requests.
+:A: JSTS uses the Jasmine (http://pivotal.github.com/jasmine) framework for JavaScript BDD. Existing testcases live in /test/spec/jsts and the testrunner is a singe html page called SpecRunner.html. Some testcases are describing and testing an isolated class, others are testing functionality combined by multiple classes. Note that a few tests uses AJAX to fetch test data in xml that originates from the original JTS project which means that the testrunner must be run on a webserver to allow the browser to make the AJAX requests.
 
 :Q: How should overloaded constructors/functions/methods be ported?
 :A: As the goal is to keep the same API as JTS. Overloaded constructors and functions must be taken care of by testing the arguments. An example is the constructor of jsts.geomgraph.TopologyLocation.
