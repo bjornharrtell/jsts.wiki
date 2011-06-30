@@ -11,9 +11,11 @@ Generic
 algorithm.*                   50%
 geom.*                        75% (require full operation.* port)
 geomgraph.*                   65%
+index.*                       75% (kdtree, quadtree and strtree)
 io.*                          90% (WKT reading/writing)
+noding.*                      1%
 operation.*                   80%
-operation.buffer.*            10%
+operation.buffer.*            20%
 operation.distance.*          100%
 operation.linemerge.*         0%
 operation.overlay.*           5%
@@ -22,7 +24,6 @@ operation.predicate.*         0%
 operation.relate.*            100%
 operation.union.*             10%
 operation.valid.*             0%
-index.*                       75% (kdtree, quadtree and strtree)
 planargraph.*                 50%
 precision.*                   0%
 shape.*                       0%
@@ -59,10 +60,10 @@ Development
 :A: As the goal is to keep the same API as JTS. Overloaded constructors and functions must be taken care of by testing the arguments. An example is the constructor of jsts.geomgraph.TopologyLocation.
 
 :Q: How should collection classes be ported?
-:A: Lists or Sets can at most times be replaced by standard JavaScript arrays. HashMap can be replaces by standard JavaScript objects. TreeMap can handles as with HashMap with sorting on element access. Iterator loops should be replaces by standard for loops on arrays.
+:A: Lists or Sets can at most times be replaced by standard JavaScript arrays. HashMap can be replaces by standard JavaScript objects. TreeMap can handles as with HashMap with sorting on element access. Iterator loops should be replaced by standard for loops on arrays.
 
-:Q: Why aren't multigeom types instanceof jsts.geom.GeometryCollection?
-:A: They are, but instanceof cannot be used because of multiple inheritance with OpenLayers classes.
+:Q: Why aren't multigeom classes instanceof jsts.geom.GeometryCollection?
+:A: Instanceof cannot identify additional classes inherited by multiple inheritance with OpenLayers, but they do inherit from jsts.geom.GeometryCollection.
 
 :Q: How should inheritance and multiple inheritance be implemented?
 :A: Example code:
@@ -79,4 +80,4 @@ The above is used to follow Google style guide and allow Eclipse to pick up the 
 In depth:
 http://www.coolpage.com/developer/javascript/Correct%20OOP%20for%20Javascript.html
 
-As of yet we cannot recommend a general solution to support multiple inheritance.
+For multiple inheritance OpenLayers.inherit is used (documented in the OpenLayers source).
