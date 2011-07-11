@@ -15,7 +15,7 @@ index.*                       75% (chain, kdtree, quadtree and strtree)
 io.*                          90% (WKT reading/writing)
 noding.*                      30%
 operation.*                   80%
-operation.buffer.*            30%
+operation.buffer.*            50%
 operation.distance.*          100%
 operation.linemerge.*         0%
 operation.overlay.*           5%
@@ -27,7 +27,7 @@ operation.valid.*             0%
 planargraph.*                 50%
 precision.*                   0%
 shape.*                       0%
-simple.*                      0%
+simplify.*                    10%
 triangulate.*                 50%
 util.*                        0%
 ============================= ==================================================================
