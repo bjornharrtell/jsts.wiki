@@ -6,7 +6,7 @@ Generic
 =======
 
 :Q: What is the current progress status?
-:A: The ported code is based on JTS trunk (1.11+). See the table below for status per namespace.
+:A: The ported code is based on JTS trunk r405 or newer (1.11+). See the table below for status per namespace.
 ============================= ==================================================================
 algorithm.*                   50%
 geom.*                        75% (require full operation.* port)
