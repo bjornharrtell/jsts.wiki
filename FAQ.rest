@@ -10,15 +10,15 @@ Generic
 ============================= ==================================================================
 algorithm.*                   50%
 geom.*                        75% (require full operation.* port)
-geomgraph.*                   65%
+geomgraph.*                   75%
 index.*                       75% (chain, kdtree, quadtree and strtree)
 io.*                          90% (WKT reading/writing)
 noding.*                      30%
 operation.*                   80%
-operation.buffer.*            50%
+operation.buffer.*            75%
 operation.distance.*          100%
 operation.linemerge.*         0%
-operation.overlay.*           5%
+operation.overlay.*           25%
 operation.polygonize.*        0%
 operation.predicate.*         0%
 operation.relate.*            100%
