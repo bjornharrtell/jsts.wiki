@@ -15,21 +15,21 @@ index.*                       75% (chain, kdtree, quadtree and strtree)
 io.*                          90% (WKT reading/writing)
 noding.*                      30%
 operation.*                   80%
-operation.buffer.*            75%
+operation.buffer.*            80%
 operation.distance.*          100%
 operation.linemerge.*         0%
-operation.overlay.*           25%
+operation.overlay.*           35%
 operation.polygonize.*        0%
 operation.predicate.*         0%
 operation.relate.*            100%
-operation.union.*             10%
+operation.union.*             30%
 operation.valid.*             0%
 planargraph.*                 50%
 precision.*                   0%
 shape.*                       0%
 simplify.*                    10%
 triangulate.*                 50%
-util.*                        0%
+util.*                        50%
 ============================= ==================================================================
 
 :Q: Is there any planned release date?
