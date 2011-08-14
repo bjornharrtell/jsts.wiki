@@ -8,21 +8,21 @@ Generic
 :Q: What is the current progress status?
 :A: The ported code is based on JTS trunk r405 or newer (1.11+). See the table below for status per namespace.
 ============================= ==================================================================
-algorithm.*                   50%
+algorithm.*                   75%
 geom.*                        75% (require full operation.* port)
 geomgraph.*                   75%
 index.*                       75% (chain, kdtree, quadtree and strtree)
 io.*                          90% (WKT reading/writing)
-noding.*                      30%
+noding.*                      75%
 operation.*                   80%
 operation.buffer.*            80%
 operation.distance.*          100%
 operation.linemerge.*         0%
-operation.overlay.*           35%
+operation.overlay.*           75%
 operation.polygonize.*        0%
 operation.predicate.*         0%
 operation.relate.*            100%
-operation.union.*             30%
+operation.union.*             75%
 operation.valid.*             0%
 planargraph.*                 50%
 precision.*                   0%
