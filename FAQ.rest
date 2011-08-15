@@ -10,19 +10,19 @@ Generic
 ============================= ==================================================================
 algorithm.*                   75%
 geom.*                        75% (require full operation.* port)
-geomgraph.*                   75%
+geomgraph.*                   90%
 index.*                       75% (chain, kdtree, quadtree and strtree)
-io.*                          90% (WKT reading/writing)
+io.*                          100% (only WKT)
 noding.*                      75%
-operation.*                   80%
-operation.buffer.*            80%
+operation.*                   100%
+operation.buffer.*            100% (known bugs remain with complex geometries)
 operation.distance.*          100%
 operation.linemerge.*         0%
-operation.overlay.*           75%
+operation.overlay.*           100% (known bugs remain complex area-area or area-line overlays)
 operation.polygonize.*        0%
 operation.predicate.*         0%
 operation.relate.*            100%
-operation.union.*             75%
+operation.union.*             100%
 operation.valid.*             0%
 planargraph.*                 50%
 precision.*                   0%
@@ -32,10 +32,7 @@ triangulate.*                 50%
 util.*                        50%
 ============================= ==================================================================
 
-:Q: Is there any planned release date?
-:A: Not yet.
-
-:Q: What is the browser requirements?
+:Q: What are the browser requirements?
 :A: Unknown at this time. The JavaScript ES5 Array methods every, forEach, map and reduce are required. If these are missing in the target browser they can be implemented as extensions using JavaScript ES3 but this compatibility layer is not currently included.
 
 :Q: Which version of OpenLayers is supported?
@@ -55,7 +52,7 @@ Development
 :Q: What conventions should be followed for JSDocs comments?
 :A: Use whatever jsdoc-toolkit_ allows/requires, since it's used to generate the API docs.
 
-110807: Also refer to the `Google JavaScript Style Guide`_ which describes a sensible type description system.
+110807: Also refer to the `Google JavaScript Style Guide`_ which provides a sensible type description system.
 
 :Q: How should test cases be handled?
 :A: JSTS uses the Jasmine_ framework for JavaScript BDD. Existing testcases live in /test/spec/jsts and the testrunner is a singe html page called SpecRunner.html. Some testcases are describing and testing an isolated class, others are testing functionality combined by multiple classes. Note that a few tests uses AJAX to fetch test data in xml that originates from the original JTS project which means that the testrunner must be run on a webserver to allow the browser to make the AJAX requests.
