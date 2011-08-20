@@ -39,7 +39,10 @@ util.*                        50%
 :A: Target version is OpenLayers 2.11
 
 :Q: Why can't I use jsts.geom.Point in OpenLayers?
-:A: There is no corresponding OpenLayers Geometry class. OpenLayers.Geometry.Point corresponds to jsts.geom.Coordinate. jsts.geom.Point has in internal coordinate which should be accessed with getCoordinate. Merging Coordinate and Point was considered but ruled out as causing more problems than it would solve.
+:A: There is no corresponding OpenLayers Geometry class. OpenLayers.Geometry.Point corresponds to jsts.geom.Coordinate. jsts.geom.Point has in internal coordinate which should be accessed with getCoordinate. Merging Coordinate and Point was considered but ruled out as causing more problems than it would solve. If you have an instance of OpenLayers.Geometry.Point and want to use it for JSTS geometry operations you will have to create an instance of jsts.geom.Point from it.
+
+:Q: Why can't I use OpenLayers.Geometry.Collection in JSTS?
+:A: The Collection class in OpenLayers is used as a base for most geometry classes in OpenLayers which is different from the the GeometryCollection class in JSTS. If you have an instance of OpenLayers.Geometry.Collection and want to use it for JSTS geometry operations you will have to create an instance of jsts.geom.GeometryCollection from it.
 
 Development
 ===========
