@@ -11,7 +11,7 @@ Generic
 algorithm.*                   75%
 geom.*                        75% (require full operation.* port)
 geomgraph.*                   90%
-index.*                       75% (chain, kdtree, quadtree and strtree)
+index.*                       75% (bintree, chain, kdtree, quadtree and strtree)
 io.*                          100% (only WKT)
 noding.*                      75%
 operation.*                   100%
