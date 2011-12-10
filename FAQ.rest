@@ -47,7 +47,7 @@ Development
 :Q: Can you outline the process of porting a Java class?
 :A: The best example is to look at some of the already ported code but the general process is to cut and paste the complete Java-code, create the constructor as a fully qualified JavaScript function, prepend each method with the fully qualified prototype of the constructor, move argument types into jsdocs comments and prepend member variables with "this". Note that additional work is almost always required because of Java/JavaScript differences.
 
-110807: I now prefer to wrap the class in a anonymous function and aliasing the referenced symbols so that you don't have to fully qualify everything. See for example the source for SinglePassNoder_.
+110807: I now prefer to wrap the class in a anonymous function and aliasing the referenced symbols so that you don't have to fully qualify everything. See for example the source for SinglePassNoder_. Note that the public symbols are still fully qualified, which is required for Eclipse to pick them up for autocompletion.
 
 :Q: What conventions should be followed for JSDocs comments?
 :A: Use whatever jsdoc-toolkit_ allows/requires, since it's used to generate the API docs.
@@ -83,7 +83,7 @@ For multiple inheritance OpenLayers.inherit is used (documented in the OpenLayer
 
 .. _Google JavaScript Style Guide: http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml
 .. _SinglePassNoder: https://github.com/bjornharrtell/jsts/blob/master/src/jsts/noding/SinglePassNoder.js
-.. _jsdoc-toolkit. http://code.google.com/p/jsdoc-toolkit
+.. _jsdoc-toolkit: http://code.google.com/p/jsdoc-toolkit
 .. _Jasmine: http://pivotal.github.com/jasmine
 .. _OOP in Javascript: http://www.coolpage.com/developer/javascript/Correct%20OOP%20for%20Javascript.html
 .. _javascript.util: https://github.com/bjornharrtell/javascript.util
