@@ -35,14 +35,11 @@ util.*                        50%
 :Q: What are the browser requirements?
 :A: Unknown at this time. The JavaScript ES5 Array methods every, forEach, map and reduce are required. If these are missing in the target browser they can be implemented as extensions using JavaScript ES3 but this compatibility layer is not currently included.
 
+:Q: How can I use JSTS Topology Suite with OpenLayers?
+:A: Use the jsts.io.OpenLayersParser class read and write methods to convert from and to OpenLayers geometries. This is a change as of version 0.11.0 where geometry classes are no longer extended from OpenLayers classes. Extending from OpenLayers classes was problematic as they had a different class structure, had clashing names with JSTS Topology Suite and made OpenLayers a hard dependency.
+
 :Q: Which version of OpenLayers is supported?
 :A: Target version is OpenLayers 2.11
-
-:Q: Why can't I use jsts.geom.Point in OpenLayers and OpenLayers.Geometry.Point in JSTS?
-:A: There is no corresponding OpenLayers class to jsts.geom.Point. OpenLayers.Geometry.Point corresponds to jsts.geom.Coordinate. jsts.geom.Point has in internal coordinate which should be accessed with getCoordinate. Merging Coordinate and Point was considered but ruled out as causing more problems than it would solve. If you have an instance of OpenLayers.Geometry.Point and want to use it for JSTS geometry operations you will have to create an instance of jsts.geom.Point from it.
-
-:Q: Why can't I use OpenLayers.Geometry.Collection in JSTS?
-:A: The Collection class in OpenLayers is used as a base for most geometry classes in OpenLayers which is different from the the GeometryCollection class in JSTS. If you have an instance of OpenLayers.Geometry.Collection and want to use it for JSTS geometry operations you will have to create an instance of jsts.geom.GeometryCollection from it.
 
 Development
 ===========
@@ -67,9 +64,6 @@ Development
 :A: Lists or Sets can at most times be replaced by standard JavaScript arrays. HashMap can be replaces by standard JavaScript objects. TreeMap can handles as with HashMap with sorting on element access. Iterator loops should be replaced by standard for loops on arrays.
 
 110807: I now think it was a mistake to replace every ArrayList, HashMap and TreeMap with generic JavaScript constructs, at least where it's part of well used public API and because it requires more changes when porting. I've now ported part of java.util classes and prefer to use them at most times, see javascript.util_.
-
-:Q: Why aren't multigeom classes instanceof jsts.geom.GeometryCollection?
-:A: Instanceof cannot identify additional classes inherited by multiple inheritance with OpenLayers, but they do inherit from jsts.geom.GeometryCollection.
 
 :Q: How should inheritance and multiple inheritance be implemented?
 :A: Example code:
