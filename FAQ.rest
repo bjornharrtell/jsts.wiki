@@ -15,10 +15,10 @@ index.*                       75% (bintree, chain, kdtree, quadtree and strtree)
 io.*                          100% (only WKT)
 noding.*                      75%
 operation.*                   100%
-operation.buffer.*            100% (known bugs remain with complex geometries)
+operation.buffer.*            100%
 operation.distance.*          100%
 operation.linemerge.*         0%
-operation.overlay.*           100% (known bugs remain complex area-area or area-line overlays)
+operation.overlay.*           100%
 operation.polygonize.*        0%
 operation.predicate.*         0%
 operation.relate.*            100%
