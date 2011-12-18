@@ -23,7 +23,7 @@ operation.polygonize.*        0%
 operation.predicate.*         0%
 operation.relate.*            100%
 operation.union.*             100%
-operation.valid.*             0%
+operation.valid.*             100%
 planargraph.*                 50%
 precision.*                   0%
 shape.*                       0%
