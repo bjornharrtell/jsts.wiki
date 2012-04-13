@@ -19,12 +19,12 @@ operation.buffer.*            100%
 operation.distance.*          100%
 operation.linemerge.*         0%
 operation.overlay.*           100%
-operation.polygonize.*        0%
+operation.polygonize.*        100%
 operation.predicate.*         0%
 operation.relate.*            100%
 operation.union.*             100%
 operation.valid.*             100%
-planargraph.*                 50%
+planargraph.*                 100%
 precision.*                   0%
 shape.*                       0%
 simplify.*                    10%
