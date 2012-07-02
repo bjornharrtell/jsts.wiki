@@ -39,7 +39,7 @@ util.*                        50%
 :A: Use the jsts.io.OpenLayersParser class read and write methods to convert from and to OpenLayers geometries. This is a change as of version 0.11.0 where geometry classes are no longer extended from OpenLayers classes. Extending from OpenLayers classes was problematic as they had a different class structure, had clashing names with JSTS Topology Suite and made OpenLayers a hard dependency.
 
 :Q: Which version of OpenLayers is supported?
-:A: Target version is OpenLayers 2.11
+:A: Target version is OpenLayers 2.12
 
 Development
 ===========
