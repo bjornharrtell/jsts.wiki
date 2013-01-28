@@ -12,7 +12,7 @@ algorithm.*                   75%
 geom.*                        75% (require full operation.* port)
 geomgraph.*                   90%
 index.*                       75% (bintree, chain, kdtree, quadtree and strtree)
-io.*                          100% (WKT and [GeoJSON](https://github.com/bjornharrtell/jsts/pull/100))
+io.*                          100% (WKT and GeoJSON)
 noding.*                      75%
 operation.*                   100%
 operation.buffer.*            100%
